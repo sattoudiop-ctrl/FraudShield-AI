@@ -1,0 +1,12 @@
+transaction_id,customer_id,amount,currency,location,transaction_type,hour,international
+TXN001,CUST001,5000,AED,Dubai,Online Payment,23,True
+TXN002,CUST002,250,AED,Dubai,Card Payment,14,False
+TXN003,CUST003,6000,AED,Abu Dhabi,Bank Transfer,14,False
+TXN004,CUST004,500,AED,London,Online Payment,2,True
+TXN005,CUST005,12000,AED,Paris,Bank Transfer,1,True
+TXN006,CUST001,150,AED,Dubai,Card Payment,10,False
+TXN007,CUST002,8500,AED,New York,Online Payment,3,True
+TXN008,CUST003,75,AED,Sharjah,Card Payment,12,False
+TXN009,CUST004,3200,AED,Dakar,Bank Transfer,16,True
+TXN010,CUST005,950,AED,Dubai,ATM Withdrawal,4,False
+TXN011,CUST006,50000,AED,London,Online Payment,3,True

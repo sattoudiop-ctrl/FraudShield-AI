@@ -1,0 +1,6 @@
+amount,hour,international,transaction_type,log_amount,is_night,is_high_amount,is_online,prediction,fraud_score,result
+100,12,0,POS,4.61512051684126,0,0,0,0,0.0,Normal
+250,15,0,Online,5.5254529391317835,0,0,1,0,0.0,Normal
+15000,2,1,Online,9.61587214452889,1,1,1,1,0.98,Suspicious
+50000,3,1,Transfer,10.819798284210286,1,1,0,1,0.96,Suspicious
+8000,23,0,ATM,8.987321812850125,1,1,0,1,0.55,Suspicious

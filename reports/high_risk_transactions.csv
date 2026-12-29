@@ -1,0 +1,5 @@
+transaction_id,customer_id,amount,currency,location,transaction_type,hour,international,historical_average,amount_ratio,behavioral_anomaly,statistical_anomaly,risk_score,risk_level
+TXN001,CUST001,5000,AED,Dubai,Online Payment,23,True,,,False,False,50,High Risk
+TXN005,CUST005,12000,AED,Paris,Bank Transfer,1,True,,,False,False,50,High Risk
+TXN007,CUST002,8500,AED,New York,Online Payment,3,True,250.0,34.0,True,False,75,Critical Risk
+TXN011,CUST006,50000,AED,London,Online Payment,3,True,,,False,True,75,Critical Risk
